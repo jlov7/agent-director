@@ -3,10 +3,7 @@ import { test, expect } from '@playwright/test';
 test('matrix mode runs scenarios and opens compare', async ({ page }) => {
   await page.goto('/');
 
-  const skipTour = page.getByRole('button', { name: 'Skip' });
-  if (await skipTour.isVisible()) {
-    await skipTour.click();
-  }
+  await page.getByRole('button', { name: 'Skip intro', exact: true }).click();
 
   await page.getByRole('button', { name: 'Matrix', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Counterfactual Replay Matrix' })).toBeVisible();
