@@ -88,7 +88,7 @@ This document maps FE-001..FE-092 completion to concrete repository evidence.
 - `scripts/templates/playwright.visual.preset.ts`
 - `docs/visual-verification-protocol.md`
 - `docs/frontend-determinism-snippets.md`
-- `/Users/jasonlovell/.codex/AGENTS.md`
+- `~/.codex/AGENTS.md`
 - `.github/pull_request_template.md`
 - `scripts/visual_artifact_viewer.mjs`
 - `docs/visual-regression-playbook.md`

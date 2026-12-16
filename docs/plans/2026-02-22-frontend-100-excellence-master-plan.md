@@ -150,7 +150,7 @@
 | FE-085 | P0 | Reusable `verify-visual` template for all repos | Done | Portable script template documented | `scripts/templates/verify-visual.template.sh`, `docs/visual-verification-protocol.md` |
 | FE-086 | P0 | Shared Playwright visual preset | Done | Reusable preset file + adoption guide | `docs/frontend-100-closure-evidence.md` |
 | FE-087 | P0 | Standard debug API schema | Done | `__READY` + debug contract documented | `docs/visual-verification-protocol.md`, `ui/tests/e2e/utils/visualContract.ts` |
-| FE-088 | P0 | Global Codex visual protocol versioning | Done | Protocol added to global AGENTS and versioned | `/Users/jasonlovell/.codex/AGENTS.md`, `docs/visual-verification-protocol.md` |
+| FE-088 | P0 | Global Codex visual protocol versioning | Done | Protocol added to global AGENTS and versioned | `~/.codex/AGENTS.md`, `docs/visual-verification-protocol.md` |
 | FE-089 | P1 | Determinism control snippets/codemods | Done | Ready-to-use snippets published | `docs/frontend-100-closure-evidence.md` |
 | FE-090 | P1 | Global PR checklist visual evidence requirement | Done | Checklist updated | `docs/frontend-100-closure-evidence.md` |
 | FE-091 | P1 | Shared visual artifact viewer | Done | Cross-repo artifact index viewer | `docs/frontend-100-closure-evidence.md` |

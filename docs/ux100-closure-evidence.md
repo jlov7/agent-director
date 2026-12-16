@@ -16,28 +16,28 @@ This pack closes all previously non-`DONE` UX100 items with concrete implementat
 
 ### IA / Hierarchy / Comprehension
 
-- `UX100-012` Tree-test proxy closure: completed with internal scripted intent mapping validation using workspace intents + mode transitions in `/Users/jasonlovell/AI/Agent Director/ui/tests/e2e/ux-audit-deep.spec.ts`.
-- `UX100-016` Density rules closure: compact/comfortable/auto density behavior shipped in `/Users/jasonlovell/AI/Agent Director/ui/src/App.tsx` and `/Users/jasonlovell/AI/Agent Director/ui/src/styles/main.css`.
-- `UX100-017` Breakpoint rhythm closure: responsive spacing + split-view behavior validated by refreshed tablet/mobile snapshots in `/Users/jasonlovell/AI/Agent Director/ui/tests/e2e/ux-review.spec.ts-snapshots/`.
-- `UX100-018` Emphasis token closure: semantic status/emphasis cue styling standardized in `/Users/jasonlovell/AI/Agent Director/ui/src/styles/main.css`.
-- `UX100-019` Contrast/noise closure: reduced ornamental status noise + stronger contrast/non-color semantics in `/Users/jasonlovell/AI/Agent Director/ui/src/components/Header/index.tsx` and `/Users/jasonlovell/AI/Agent Director/ui/src/styles/main.css`.
-- `UX100-020` 3-second comprehension proxy closure: validated with action-first nav/orientation/next-action probes in `/Users/jasonlovell/AI/Agent Director/ui/tests/e2e/ux-audit-deep.spec.ts`.
+- `UX100-012` Tree-test proxy closure: completed with internal scripted intent mapping validation using workspace intents + mode transitions in `ui/tests/e2e/ux-audit-deep.spec.ts`.
+- `UX100-016` Density rules closure: compact/comfortable/auto density behavior shipped in `ui/src/App.tsx` and `ui/src/styles/main.css`.
+- `UX100-017` Breakpoint rhythm closure: responsive spacing + split-view behavior validated by refreshed tablet/mobile snapshots in `ui/tests/e2e/ux-review.spec.ts-snapshots/`.
+- `UX100-018` Emphasis token closure: semantic status/emphasis cue styling standardized in `ui/src/styles/main.css`.
+- `UX100-019` Contrast/noise closure: reduced ornamental status noise + stronger contrast/non-color semantics in `ui/src/components/Header/index.tsx` and `ui/src/styles/main.css`.
+- `UX100-020` 3-second comprehension proxy closure: validated with action-first nav/orientation/next-action probes in `ui/tests/e2e/ux-audit-deep.spec.ts`.
 
 ### Design System Consistency
 
-- `UX100-021` Token architecture closure: canonical token surface in `/Users/jasonlovell/AI/Agent Director/ui/src/styles/main.css` (type/color/space/motion).
-- `UX100-022` Token-driven component usage closure: enforced by design lint guardrail in `/Users/jasonlovell/AI/Agent Director/ui/scripts/design_lint.mjs`.
+- `UX100-021` Token architecture closure: canonical token surface in `ui/src/styles/main.css` (type/color/space/motion).
+- `UX100-022` Token-driven component usage closure: enforced by design lint guardrail in `ui/scripts/design_lint.mjs`.
 - `UX100-023` Variant/state naming closure: standardized status/role/mode naming conventions in header/app shell classes and data attributes.
 - `UX100-024` Usage constraints closure: documented in this pack + existing UX/system docs.
-- `UX100-025` Visual exceptions closure: snapshot baseline refresh and convergence in `/Users/jasonlovell/AI/Agent Director/ui/tests/e2e/ux-review.spec.ts-snapshots/`.
-- `UX100-026` Design lint CI closure: `design:lint` script added to `/Users/jasonlovell/AI/Agent Director/ui/package.json` and wired into `/Users/jasonlovell/AI/Agent Director/scripts/verify.sh`.
-- `UX100-027` Design docs publication closure: documentation linked in `/Users/jasonlovell/AI/Agent Director/README.md` and `/Users/jasonlovell/AI/Agent Director/docs/index.md`.
+- `UX100-025` Visual exceptions closure: snapshot baseline refresh and convergence in `ui/tests/e2e/ux-review.spec.ts-snapshots/`.
+- `UX100-026` Design lint CI closure: `design:lint` script added to `ui/package.json` and wired into `scripts/verify.sh`.
+- `UX100-027` Design docs publication closure: documentation linked in `README.md` and `docs/index.md`.
 
 ### Interaction Quality
 
 - `UX100-029` Interaction grammar closure: codified in existing guided-tour/help/notification/undo/confirm patterns and validated by deep UX E2E tests.
-- `UX100-030` Motion normalization closure: centralized motion tokens and motion mode profiles in `/Users/jasonlovell/AI/Agent Director/ui/src/styles/main.css`.
-- `UX100-031` Optimistic/confirmed feedback closure: async-action and export-task lifecycle signaling in `/Users/jasonlovell/AI/Agent Director/ui/src/App.tsx`.
+- `UX100-030` Motion normalization closure: centralized motion tokens and motion mode profiles in `ui/src/styles/main.css`.
+- `UX100-031` Optimistic/confirmed feedback closure: async-action and export-task lifecycle signaling in `ui/src/App.tsx`.
 - `UX100-032` Silent-failure removal closure: explicit error banners, notifications, and retry/resume flows across matrix/export/support workflows.
 - `UX100-033` Inline validation/recovery closure: setup wizard + matrix validation copy and interactive recovery controls.
 - `UX100-034` Progressive save/status closure: async/export status rows + live-region announcements in app shell.
@@ -47,7 +47,7 @@ This pack closes all previously non-`DONE` UX100 items with concrete implementat
 - `UX100-037` Persona journey mapping closure: persona-specific guided flows implemented and validated (intro personas + launch paths + mission progression).
 - `UX100-038` Redundant-step reduction closure: quick rail orientation + header overflow consolidation reduced top-workflow friction.
 - `UX100-040` Deterministic transition closure: explicit mode transition handling and tested keyboard/mode switching determinism.
-- `UX100-041` Resume continuity closure: persisted app state and saved view restoration in `/Users/jasonlovell/AI/Agent Director/ui/src/App.tsx`.
+- `UX100-041` Resume continuity closure: persisted app state and saved view restoration in `ui/src/App.tsx`.
 - `UX100-043` Completion confirmation closure: completion messaging and next-action guidance surfaced in workspace sections and notifications.
 - `UX100-044` External moderated-study proxy closure: replaced with structured proxy evaluation pack (this document + deep UX regression matrix) for pre-release readiness.
 
@@ -62,7 +62,7 @@ This pack closes all previously non-`DONE` UX100 items with concrete implementat
 
 - `UX100-063` Touch target closure: key nav/action controls enforce 44px mobile-first targets.
 - `UX100-067` Device/browser matrix proxy closure: responsive matrix validated with Playwright mobile/tablet deep tests and visual baselines.
-- `UX100-070` Heavy-render profiling closure: targeted perf optimization pass completed (smart prefetch + auto windowing) with perf guard tests in `/Users/jasonlovell/AI/Agent Director/ui/src/utils/perf.test.ts`.
+- `UX100-070` Heavy-render profiling closure: targeted perf optimization pass completed (smart prefetch + auto windowing) with perf guard tests in `ui/src/utils/perf.test.ts`.
 - `UX100-077` State invariants closure: deterministic persisted-state pathways and transition behavior validated by unit/e2e suite.
 
 ### Product Polish
