@@ -66,10 +66,9 @@ test.describe('Deep UX audit probes', () => {
     await page.goto('/');
 
     const toggle = page.locator('.quick-actions-toggle');
-    const visible = await toggle.isVisible();
+    await expect(toggle).toBeVisible();
     const box = await toggle.boundingBox();
     const inViewport = !!box && box.y >= 0 && box.y + box.height <= 844;
-    expect(visible).toBe(true);
     expect(inViewport).toBe(true);
   });
 
